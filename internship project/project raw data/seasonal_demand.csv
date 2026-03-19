@@ -1,0 +1,73 @@
+Season_ID,Year,Month,Quarter,Season_Name,Festival_Name
+6001,2023,3,First Quarter,Savannah,SummerFest
+6002,2023,11,Spring,Arctic,StarlightCelebration
+6003,2023,3,Autumn,Mediterranean,CityLightsFestival
+6004,2024,3,Second Quarter,Arctic,StarlightCelebration
+6005,2023,11,Second Quarter,Mediterranean,StarlightCelebration
+6006,2024,11,July-September,Tropical,StarlightCelebration
+6007,2025,5,Summer,Tropical,MoonlightFestival
+6008,2023,5,Autumn,Rainforest,MoonlightFestival
+6009,2024,6,Winter,Arctic,MoonlightFestival
+6010,2023,9,First Quarter,Tundra,MoonlightFestival
+6011,2025,11,Winter,Arctic,BlossomFest
+6012,2025,8,April-June,Desert,CityLightsFestival
+6013,2025,2,January-March,Arctic,CityLightsFestival
+6014,2024,12,Second Quarter,Mediterranean,JungleJamboree
+6015,2023,8,First Quarter,Mediterranean,MountainGala
+6016,2025,4,First Quarter,Steppe,MoonlightFestival
+6017,2023,10,Autumn,Savannah,OceanFiesta
+6018,2024,1,Second Quarter,Polar,MountainGala
+6019,2024,4,First Quarter,Tundra,SummerFest
+6020,2024,12,January-March,Tundra,SunsetFiesta
+6021,2025,5,Winter,Rainforest,JungleJamboree
+6022,2025,3,Summer,Rainforest,CityLightsFestival
+6023,2023,9,January-March,Desert,BlossomFest
+6024,2025,1,October-December,Autumn,SummerFest
+6025,2025,9,October-December,Autumn,CityLightsFestival
+6026,2024,6,Spring,Arctic,SummerFest
+6027,2023,2,July-September,Tundra,BlossomFest
+6028,2023,12,July-September,Arctic,StarlightCelebration
+6029,2023,6,July-September,Rainforest,CityLightsFestival
+6030,2025,3,July-September,Mediterranean,MountainGala
+6031,2025,1,Summer,Steppe,MountainGala
+6032,2024,2,Spring,Desert,SunsetFiesta
+6033,2023,5,Spring,Tundra,BlossomFest
+6034,2023,7,Winter,Tundra,SunsetFiesta
+6035,2025,12,Second Quarter,Rainforest,BlossomFest
+6036,2023,2,Spring,Autumn,HarvestFest
+6037,2024,12,July-September,Desert,HarvestFest
+6038,2024,11,April-June,Mediterranean,OceanFiesta
+6039,2024,5,Winter,Arctic,JungleJamboree
+6040,2024,1,Autumn,Savannah,SunsetFiesta
+6041,2023,9,Winter,Arctic,HarvestFest
+6042,2023,4,July-September,Desert,MountainGala
+6043,2023,6,Second Quarter,Mediterranean,MountainGala
+6044,2025,5,October-December,Arctic,SummerFest
+6045,2023,7,First Quarter,Desert,SunsetFiesta
+6046,2023,12,April-June,Polar,StarlightCelebration
+6047,2025,9,Autumn,Rainforest,CityLightsFestival
+6048,2024,4,First Quarter,Tropical,HarvestFest
+6049,2024,9,Spring,Tundra,BlossomFest
+6050,2024,11,April-June,Autumn,OceanFiesta
+6051,2025,8,Summer,Rainforest,SunsetFiesta
+6052,2025,12,Winter,Mediterranean,MountainGala
+6053,2024,5,January-March,Savannah,JungleJamboree
+6054,2024,11,First Quarter,Autumn,SunsetFiesta
+6055,2024,11,July-September,Tundra,SunsetFiesta
+6056,2024,8,January-March,Savannah,CityLightsFestival
+6057,2024,1,October-December,Arctic,SunsetFiesta
+6058,2024,10,Second Quarter,Steppe,BlossomFest
+6059,2025,9,July-September,Tropical,MoonlightFestival
+6060,2024,8,July-September,Arctic,BlossomFest
+6061,2023,11,January-March,Savannah,CityLightsFestival
+6062,2025,9,Summer,Tropical,SummerFest
+6063,2025,8,October-December,Rainforest,MoonlightFestival
+6064,2023,8,Spring,Steppe,CityLightsFestival
+6065,2024,2,Second Quarter,Polar,SunsetFiesta
+6066,2024,2,October-December,Autumn,MoonlightFestival
+6067,2023,2,Summer,Tundra,CityLightsFestival
+6068,2025,10,October-December,Arctic,OceanFiesta
+6069,2025,9,Summer,Desert,SunsetFiesta
+6070,2025,12,Second Quarter,Tropical,MoonlightFestival
+6071,2025,7,April-June,Tropical,SummerFest
+6072,2023,5,October-December,Savannah,OceanFiesta

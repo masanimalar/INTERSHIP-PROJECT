@@ -1,0 +1,501 @@
+customer_ID,first_name,last_name,gender,Date_of_Birth,ADDRESS,City,state,Mobile_Number,Acquisition_Channel,Loyalty_Tier,Total_Lifetime_Bookings
+1001,Hy,Betteney,Male,23/02/1996,Suite 13,Columbus,Mississippi,662-230-3143,Direct,pewter,29
+1002,Waldemar,Gainseford,Male,24/04/1964,Suite 98,Aurora,Colorado,303-779-6108,Direct,copper,26
+1003,Armando,Jewitt,Male,20/07/1980,Suite 100,Flint,Michigan,810-318-8472,Paid Ads,steel,5
+1004,Saleem,Ledgister,Male,1/9/1988,12th Floor,Edmond,Oklahoma,405-738-0331,Paid Ads,rose gold,5
+1005,Vita,Farlamb,Female,10/12/1965,11th Floor,San Diego,California,619-771-6652,Organic,copper,26
+1006,Cordy,O'Dee,Male,4/12/1968,14th Floor,Roanoke,Virginia,540-415-2928,Organic,aluminum,10
+1007,Anna-maria,Brisland,Female,18/05/2019,12th Floor,Miami,Florida,305-522-6656,Referral,bronze,19
+1008,Rosamond,Bail,Genderfluid,8/4/1996,3rd Floor,Denver,Colorado,720-818-1245,Paid Ads,rose gold,2
+1009,Robb,Pennycord,Male,25/06/1969,Apt 1014,Phoenix,Arizona,602-831-1235,Direct,rose gold,29
+1010,Hetty,Bernade,Female,7/4/2000,Room 621,Jackson,Tennessee,731-888-3568,Direct,steel,15
+1011,Daniel,Ahern,Male,14/03/1985,PO Box 69051,Fresno,California,559-698-0141,Direct,steel,4
+1012,Jeff,Pavia,Male,18/10/2000,Room 115,New York City,New York,212-501-6989,Direct,brass,24
+1013,Brigid,Edwardes,Female,25/07/1982,PO Box 21489,Memphis,Tennessee,901-794-0076,Direct,nickel,9
+1014,Burty,Cordova,Male,6/6/1989,Apt 1061,Montgomery,Alabama,334-224-6656,Direct,bronze,30
+1015,Terrill,Greetland,Male,18/08/1979,Room 1091,Fort Worth,Texas,682-582-4553,Direct,bronze,7
+1016,Roseanne,Preddle,Female,28/10/1985,Apt 1763,Bridgeport,Connecticut,203-954-2248,Direct,bronze,7
+1017,Giffy,Alejandri,Male,16/08/2014,Apt 1090,New York City,New York,212-988-2085,Organic,brass,29
+1018,Ester,Schimank,Female,30/11/2017,Suite 78,Dallas,Texas,214-256-6732,Organic,bronze,17
+1019,Kelley,Blomefield,Female,5/11/1966,Room 318,London,Kentucky,606-210-9392,Paid Ads,rose gold,28
+1020,Kleon,Snawdon,Male,28/02/2012,Suite 50,Memphis,Tennessee,901-540-3583,Organic,titanium,25
+1021,Kele,Vedenyapin,Polygender,1/9/2008,Room 258,Irvine,California,714-114-4036,Organic,copper,14
+1022,Freddy,Dimond,Male,16/06/2009,Room 1499,Myrtle Beach,South Carolina,843-492-6836,Paid Ads,iron,16
+1023,Gardener,Jobling,Male,24/11/2018,PO Box 21552,Whittier,California,562-381-7286,Organic,aluminum,21
+1024,Tiffany,Boother,Female,3/1/1994,12th Floor,Miami,Florida,305-860-8955,Direct,iron,2
+1025,Sybila,Ludy,Female,26/04/2021,Room 1375,New Haven,Connecticut,203-756-7034,Organic,aluminum,18
+1026,Freemon,Duerden,Male,26/12/1981,PO Box 55075,Monticello,Minnesota,763-110-7331,Referral,iron,18
+1027,Roderigo,Quinnet,Male,6/3/2010,Apt 1336,San Antonio,Texas,210-327-7292,Referral,copper,14
+1028,Leonerd,Paradin,Male,3/12/1994,Room 1915,,Connecticut,860-801-2486,Paid Ads,nickel,1
+1029,Leopold,Bellefant,Male,9/9/1978,Room 1149,Hagerstown,Maryland,240-869-2982,Organic,bronze,30
+1030,Cahra,Taw,Female,21/10/2006,PO Box 88410,South Lake Tahoe,California,530-619-2847,Organic,rose gold,17
+1031,Carolyn,Vass,Genderfluid,21/03/2007,Room 419,,Pennsylvania,412-312-3394,Referral,iron,9
+1032,Maryjane,Di Francesco,Female,1/6/1984,Apt 1879,Hartford,Connecticut,860-937-4541,Direct,titanium,12
+1033,Elsinore,Willbraham,Female,17/04/2018,Room 675,Philadelphia,Pennsylvania,215-845-0064,Organic,aluminum,15
+1034,Rebbecca,Burford,Genderfluid,29/06/2005,PO Box 24748,Waterloo,Iowa,319-988-0519,Paid Ads,nickel,13
+1035,Adelheid,Eubank,Female,29/09/1995,Suite 39,Albany,New York,518-735-2303,Referral,pewter,27
+1036,Flor,Showl,Female,13/01/1976,20th Floor,Greensboro,North Carolina,336-559-0761,Paid Ads,iron,6
+1037,Kellen,Atkinson,Male,29/01/2010,3rd Floor,Madison,Wisconsin,608-968-6340,Referral,pewter,12
+1038,Ilyse,Osorio,Female,28/05/2007,Apt 1681,Springfield,Massachusetts,413-656-0144,Paid Ads,bronze,28
+1039,Gusti,Dominetti,Female,7/4/2005,Room 1054,Miami,Florida,305-987-0811,Organic,titanium,29
+1040,Trenton,Junkison,Male,23/09/1961,Room 657,Dallas,Texas,214-613-1685,Paid Ads,iron,8
+1041,Ignacio,Higbin,Male,5/10/1970,Suite 58,Seattle,Washington,206-476-6987,Direct,aluminum,7
+1042,Alexia,Plank,Female,1/12/1988,PO Box 50199,Long Beach,California,562-634-4208,Paid Ads,iron,20
+1043,Dorolice,Pelz,Female,3/4/1986,5th Floor,Greenville,South Carolina,864-194-3911,Direct,titanium,10
+1044,Hildegarde,Hymor,Female,13/07/1990,Suite 35,Fresno,California,559-368-3177,Organic,iron,26
+1045,Christalle,Shawdforth,Female,2/4/1970,PO Box 49243,Fort Lauderdale,Florida,954-963-3633,Referral,titanium,22
+1046,Camey,Crumby,Male,10/3/1981,PO Box 78418,Norfolk,Virginia,757-278-8279,Organic,iron,8
+1047,Webb,Straun,Male,11/2/1987,Apt 1249,Tampa,Florida,813-320-9280,Paid Ads,titanium,27
+1048,Erie,Maybury,Male,20/07/1973,Suite 98,Alexandria,Virginia,571-948-1873,Organic,iron,27
+1049,Trevar,Morfett,Male,17/05/1992,PO Box 13512,El Paso,Texas,915-759-5166,Referral,rose gold,12
+1050,Camellia,Barnhill,Female,21/03/2016,Room 1191,Charlotte,North Carolina,704-447-6488,Referral,pewter,10
+1051,Joanne,Gingel,Female,10/3/1977,Apt 1953,Houston,Texas,281-515-3498,Organic,copper,12
+1052,Davidde,Egle of Germany,Male,30/04/2010,Suite 80,Mobile,Alabama,251-846-9978,Referral,brass,13
+1053,Izzy,Lofts,Male,26/05/1985,Suite 62,Worcester,Massachusetts,508-545-9349,Direct,rose gold,1
+1054,Padraig,Hyams,Male,17/01/2008,Apt 1100,Orlando,Florida,407-672-2325,Direct,aluminum,5
+1055,Ive,Whittingham,Male,19/08/2001,Room 1941,Salt Lake City,Utah,801-190-5435,Organic,pewter,7
+1056,Kissie,Cato,Female,22/08/2019,Apt 18,Naples,Florida,239-725-2234,Organic,iron,6
+1057,Thain,Brigginshaw,Male,5/11/2016,20th Floor,Memphis,Tennessee,901-510-4286,Direct,nickel,26
+1058,Jennee,Longbothom,Bigender,11/8/2003,9th Floor,San Diego,California,858-923-2452,Referral,nickel,28
+1059,Caryl,Parke,Male,24/10/1981,Apt 75,Philadelphia,Pennsylvania,215-162-8136,Paid Ads,copper,8
+1060,Elysha,Hockey,Female,14/12/2024,2nd Floor,El Paso,Texas,915-387-1245,Organic,bronze,28
+1061,Ernie,Craigie,Male,11/12/1981,PO Box 77070,Washington,District of Columbia,202-752-3069,Organic,steel,9
+1062,Kaitlynn,Kerkham,Female,5/5/1978,Suite 96,Phoenix,Arizona,480-727-1984,Organic,aluminum,27
+1063,Minta,Bluett,Female,21/04/2002,Suite 32,Trenton,New Jersey,609-351-1230,Referral,rose gold,8
+1064,Venus,Spurr,Non-binary,8/1/2004,14th Floor,Denver,Colorado,720-459-5952,Referral,nickel,10
+1065,Remus,Baistow,Non-binary,12/7/2015,20th Floor,Columbus,Georgia,706-683-3873,Referral,pewter,20
+1066,Malanie,Schwandt,Female,31/01/1966,11th Floor,Memphis,Tennessee,901-843-1177,Direct,iron,27
+1067,Evan,Keavy,Male,23/06/2010,PO Box 97201,Hialeah,Florida,305-651-4052,Organic,pewter,23
+1068,Guilbert,Kirkness,Male,2/1/1970,Apt 1160,Odessa,Texas,432-666-7119,Paid Ads,steel,28
+1069,George,McKie,Male,26/10/2014,Room 1595,Sioux Falls,South Dakota,605-296-4072,Direct,titanium,30
+1070,Elmore,Szimoni,Male,21/04/1974,Room 1814,North Little Rock,Arkansas,501-183-7038,Referral,copper,16
+1071,Dulcia,Eyam,Female,29/08/1986,Apt 1018,Kansas City,Missouri,816-901-6659,Direct,aluminum,22
+1072,Kienan,Lougheid,,25/03/2015,17th Floor,New York City,New York,212-785-5978,Paid Ads,brass,20
+1073,Zeke,Dobbs,Male,20/09/2016,Room 433,New York City,New York,917-162-3090,Organic,copper,17
+1074,Cele,Ebenezer,Female,2/2/1961,Suite 41,Jamaica,New York,917-926-0565,Organic,steel,3
+1075,Gearalt,Rupel,Male,11/3/2019,14th Floor,Richmond,Virginia,804-175-9345,Paid Ads,nickel,5
+1076,Guss,Cocker,Male,13/10/1965,Room 600,Farmington,Michigan,248-320-1751,Direct,rose gold,10
+1077,Anastasie,Trorey,Female,26/04/2010,Suite 97,Little Rock,Arkansas,501-700-1039,Referral,nickel,23
+1078,Monte,Mussalli,Male,14/06/2000,Apt 1680,,Alabama,256-972-6996,Referral,bronze,13
+1079,Carly,Chaise,Female,2/1/2019,Suite 100,Temple,Texas,254-962-1136,Organic,titanium,17
+1080,Kelsi,Guise,Female,24/08/1993,PO Box 85969,Tacoma,Washington,253-548-3543,Referral,nickel,19
+1081,Jane,McGing,Female,27/12/1962,5th Floor,Hyattsville,Maryland,301-869-9426,Referral,iron,20
+1082,Riki,Ivashkov,,5/4/1968,6th Floor,Orlando,Florida,321-154-5984,Organic,pewter,7
+1083,Debi,Vick,Genderfluid,26/12/1970,PO Box 78622,Schaumburg,Illinois,847-574-2335,Organic,bronze,7
+1084,Tades,Romain,Male,5/5/2016,Suite 39,Philadelphia,Pennsylvania,215-447-0131,Organic,steel,26
+1085,Rufus,Rusk,Male,27/09/1976,Apt 1698,Cincinnati,Ohio,513-880-9903,Organic,rose gold,13
+1086,Erina,Fairbairn,Female,19/01/1973,Room 625,Lexington,Kentucky,859-849-6322,Direct,bronze,6
+1087,Alfy,Scoone,Female,11/8/1965,Suite 59,Los Angeles,California,562-822-2847,Direct,copper,10
+1088,Emory,Ivery,Male,30/07/1997,Suite 32,Waterbury,Connecticut,203-667-3875,Referral,copper,29
+1089,Nathanael,Oldfield,Male,6/5/2012,Suite 97,Toledo,Ohio,419-544-4185,Direct,pewter,16
+1090,Jaymie,Lippett,Male,7/10/2023,PO Box 2187,Wichita Falls,Texas,940-635-3805,Paid Ads,aluminum,20
+1091,Westleigh,Carbine,Male,23/09/1984,Suite 60,Saint Paul,Minnesota,763-744-1111,Referral,steel,28
+1092,Cosimo,Jump,,12/2/2016,Suite 100,Birmingham,Alabama,205-531-4074,Direct,rose gold,16
+1093,Suzanna,Starbeck,Female,3/11/1989,Suite 15,Lynn,Massachusetts,781-147-0399,Paid Ads,nickel,25
+1094,Athene,Hammarberg,Female,26/01/2019,20th Floor,New York City,New York,212-491-9870,Paid Ads,iron,29
+1095,Osborn,Eakle,Male,19/01/1966,Suite 55,Los Angeles,California,213-148-9752,Organic,iron,22
+1096,Wanids,Curnock,Female,13/08/1993,Room 941,Miami,Florida,786-933-6073,Organic,iron,24
+1097,Cad,Long,Male,1/6/1966,PO Box 94110,Stamford,Connecticut,203-649-9852,Organic,aluminum,2
+1098,Lynett,Delooze,Female,17/07/1986,10th Floor,Yakima,Washington,509-968-4504,Paid Ads,rose gold,30
+1099,Filbert,Dawnay,Bigender,17/08/2003,Suite 34,Portland,Oregon,971-907-9435,Paid Ads,bronze,4
+1100,Grantley,Haisell,Male,25/08/1970,PO Box 35407,San Diego,California,619-184-8454,Paid Ads,brass,14
+1101,Riordan,Bazire,Genderqueer,4/4/1963,Suite 46,Naples,Florida,941-336-8935,Organic,copper,13
+1102,Alexa,Elsom,Female,9/1/1968,Apt 463,Tulsa,Oklahoma,918-879-3259,Referral,aluminum,29
+1103,Delmor,Conwell,Male,30/11/1966,Apt 596,Minneapolis,Minnesota,612-507-5903,Referral,rose gold,26
+1104,Letta,Clemenson,Female,31/03/1964,Suite 54,Bethesda,Maryland,301-252-3160,Organic,brass,13
+1105,Tiebout,Dutnell,Male,19/06/1998,17th Floor,New York City,New York,646-657-6550,Organic,brass,13
+1106,Liliane,Elnough,Female,30/06/2015,19th Floor,Grand Rapids,Michigan,616-328-9128,Referral,iron,9
+1107,Mimi,Plom,Female,2/5/1971,Suite 32,,Florida,754-415-3180,Organic,iron,17
+1108,Andrea,Barff,Male,7/12/1975,Apt 6,Mobile,Alabama,251-245-5860,Organic,bronze,30
+1109,Eal,Songest,Male,22/07/2008,PO Box 49614,Amarillo,Texas,806-648-1339,Direct,pewter,24
+1110,Betty,Ceeley,Agender,31/01/1973,3rd Floor,Pensacola,Florida,850-312-8122,Referral,bronze,19
+1111,Leo,Drioli,Male,6/8/2005,9th Floor,Corpus Christi,Texas,361-726-4825,Direct,nickel,10
+1112,Edna,Stoter,Female,5/4/1973,Suite 83,Modesto,California,559-634-2343,Direct,rose gold,9
+1113,Elizabeth,Coogan,Female,31/01/1985,Apt 641,Berkeley,California,510-173-6756,Paid Ads,steel,11
+1114,Lyndel,Boorer,Female,13/08/1963,Apt 995,Oakland,California,510-650-3042,Organic,nickel,11
+1115,Ignaz,MacMeeking,Male,27/02/2021,19th Floor,,New York,212-995-9676,Referral,nickel,15
+1116,Francois,Mushet,Male,26/12/1983,Room 864,Sacramento,California,916-128-1729,Organic,brass,14
+1117,Donnell,Charnick,Bigender,1/2/1973,Room 1288,Orlando,Florida,321-609-9307,Referral,titanium,1
+1118,Cherice,Llewelyn,Female,14/12/1970,Apt 1444,Pittsburgh,Pennsylvania,412-423-4298,Organic,copper,29
+1119,Aida,Whitney,Female,25/08/2023,PO Box 97697,Miami,Florida,305-291-9553,Referral,iron,28
+1120,Sonnnie,Aleksidze,Female,15/03/1981,Apt 578,Phoenix,Arizona,623-141-0005,Referral,steel,29
+1121,Ursuline,Murfett,Female,1/1/1967,PO Box 29131,Canton,Ohio,330-580-5364,Organic,titanium,30
+1122,Alanson,Triner,Male,26/07/2017,PO Box 96275,Brooklyn,New York,212-159-6263,Organic,pewter,3
+1123,Datha,De Goey,Female,20/07/1980,Apt 1053,Galveston,Texas,281-663-3270,Direct,aluminum,7
+1124,Rock,Slixby,Male,4/8/1971,PO Box 12916,San Diego,California,619-722-2137,Referral,aluminum,3
+1125,Berenice,Macon,Female,,Apt 436,Arlington,Virginia,703-598-3441,Organic,iron,23
+1126,Herman,Liccardo,Male,9/10/2017,Suite 43,Saint Louis,Missouri,314-562-2577,Direct,copper,10
+1127,Virginia,Stubley,Female,24/06/1977,Apt 381,Atlanta,Georgia,678-591-0997,Organic,brass,24
+1128,Findley,McGarahan,Male,7/4/1983,PO Box 25664,Knoxville,Tennessee,865-798-9870,Paid Ads,pewter,9
+1129,Stearn,Kiffin,Male,10/7/1984,Suite 94,Palatine,Illinois,847-725-1497,Paid Ads,titanium,1
+1130,Abel,Witt,,14/06/2013,Suite 63,,Mississippi,601-317-8707,Paid Ads,nickel,16
+1131,Ernesto,Calderwood,Male,3/2/1976,PO Box 34424,Dallas,Texas,469-634-3110,Referral,steel,20
+1132,Tildi,Cousins,Genderqueer,6/9/1975,Apt 1442,Norwalk,Connecticut,203-647-6245,Paid Ads,pewter,14
+1133,Wallace,McKelloch,Male,21/09/2001,Apt 439,Seattle,Washington,425-798-8593,Referral,iron,22
+1134,Arturo,MacLice,Male,21/11/1982,PO Box 6722,Syracuse,New York,315-535-4141,Organic,titanium,23
+1135,Cass,Spiby,Male,,3rd Floor,Memphis,Tennessee,901-962-1722,Paid Ads,copper,21
+1136,Deena,Dodshon,Female,23/02/1971,Suite 46,Detroit,Michigan,313-966-3316,Referral,brass,22
+1137,Fidelio,Beneix,Male,22/05/1968,Room 1060,San Francisco,California,415-515-7166,Organic,nickel,10
+1138,Livvie,Ovise,Female,15/07/1963,Suite 100,Austin,Texas,512-565-2393,Paid Ads,rose gold,8
+1139,Nefen,Andrez,Male,13/01/2018,Room 1696,Buffalo,New York,716-889-3015,Referral,pewter,10
+1140,Pavla,Haker,Polygender,24/12/2015,14th Floor,Savannah,Georgia,912-947-4413,Referral,nickel,4
+1141,Prisca,Sneller,Female,12/2/2012,PO Box 76790,North Las Vegas,Nevada,702-841-7356,Direct,steel,4
+1142,Titus,Fitzpatrick,Male,24/04/2009,19th Floor,Tulsa,Oklahoma,918-450-6408,Referral,iron,5
+1143,Rosabelle,Voice,Female,11/7/1996,16th Floor,Evansville,Indiana,812-311-7739,Paid Ads,nickel,18
+1144,De,Espina,Female,29/05/1975,Room 22,Anderson,South Carolina,864-644-5011,Organic,bronze,10
+1145,Blondelle,Branni,Female,12/4/1972,5th Floor,Saint Louis,Missouri,314-822-5571,Paid Ads,copper,16
+1146,Murry,Hirsch,Male,31/01/2008,PO Box 85265,West Palm Beach,Florida,561-956-2291,Organic,rose gold,3
+1147,Ferdinanda,Filippi,Female,4/5/2015,PO Box 55708,Lansing,Michigan,517-858-0524,Paid Ads,pewter,1
+1148,Annadiana,Horder,Genderqueer,12/3/1967,PO Box 34254,Columbus,Mississippi,662-528-3794,Direct,copper,11
+1149,Cecilla,Willmore,Female,26/02/2001,Suite 47,Hartford,Connecticut,860-930-5068,Paid Ads,bronze,26
+1150,Thibaut,Jarvie,Male,21/01/2010,17th Floor,Little Rock,Arkansas,501-738-5006,Referral,steel,27
+1151,Zackariah,McCarney,Agender,3/4/1987,Suite 96,Panama City,Florida,850-954-4693,Direct,aluminum,8
+1152,Danni,Steely,Female,16/07/1978,Apt 860,Lafayette,Louisiana,337-634-8636,Direct,titanium,18
+1153,Winnie,Ivers,Female,8/4/2011,Room 1685,Austin,Texas,512-103-1554,Paid Ads,iron,29
+1154,Emmerich,Brendish,Male,5/8/1990,PO Box 51398,Morgantown,West Virginia,304-303-4602,Direct,brass,28
+1155,Tan,Faill,Male,21/08/1972,PO Box 67818,New York City,New York,917-657-7664,Organic,aluminum,15
+1156,Alyse,Grimley,Female,20/12/1972,Suite 64,Mesa,Arizona,602-269-1801,Direct,titanium,26
+1157,Ania,Armatage,Female,10/10/2009,PO Box 61889,Panama City,Florida,850-570-1999,Direct,iron,14
+1158,Zora,Hune,Female,11/6/1972,Suite 42,Kansas City,Missouri,816-724-3173,Referral,aluminum,8
+1159,Jemmy,Dutch,Female,12/4/1975,Apt 722,Colorado Springs,Colorado,719-321-0945,Direct,copper,1
+1160,Karel,Overstreet,Female,,PO Box 56673,Lexington,Kentucky,859-155-9509,Organic,bronze,14
+1161,Tamarra,Oselton,Female,9/7/1962,Apt 1521,Indianapolis,Indiana,317-793-1079,Organic,copper,6
+1162,Elvina,Kindon,Female,12/4/1986,Suite 1,Chattanooga,Tennessee,423-210-1696,Direct,copper,15
+1163,Kaitlin,Wherton,Female,21/12/1998,Suite 84,Dallas,Texas,214-274-6229,Direct,titanium,3
+1164,Hortensia,Rampage,Female,23/10/1974,4th Floor,Phoenix,Arizona,602-894-2731,Referral,aluminum,2
+1165,Seward,Heynen,Male,10/6/1981,Room 55,Richmond,Virginia,804-234-3955,Paid Ads,pewter,21
+1166,Merrill,Killgus,Female,6/4/1971,Suite 6,Boise,Idaho,208-833-8157,Referral,brass,16
+1167,Garwood,Runsey,Male,15/05/2018,15th Floor,Indianapolis,Indiana,317-749-0662,Referral,steel,11
+1168,Ferne,Jovis,Genderqueer,12/1/2005,Room 522,Escondido,California,760-611-7768,Direct,titanium,9
+1169,Esme,Girodin,Male,7/1/1976,Apt 1290,Charleston,West Virginia,304-174-3582,Referral,pewter,1
+1170,Pammy,Arnoldi,Female,9/6/2010,Apt 1070,Spokane,Washington,509-378-8368,Referral,nickel,14
+1171,Tanny,Wootton,Male,7/10/2004,Suite 5,Los Angeles,California,213-983-1101,Paid Ads,brass,25
+1172,Andromache,Widdowfield,Female,19/11/2001,Suite 34,Fairfield,Connecticut,203-825-8456,Organic,aluminum,18
+1173,Lavena,Towell,Female,5/5/1981,PO Box 94492,Los Angeles,California,213-130-9730,Referral,aluminum,27
+1174,Duane,Melbourne,Male,23/12/2024,Room 832,Annapolis,Maryland,301-729-0841,Paid Ads,rose gold,11
+1175,Corbin,Dible,Male,21/12/1989,PO Box 67781,Tucson,Arizona,520-551-0498,Direct,nickel,27
+1176,Christian,Lathleiff,Male,15/03/1962,PO Box 3638,Whittier,California,562-626-9557,Referral,steel,25
+1177,Russ,Statham,Male,24/03/1991,PO Box 68294,Kansas City,Missouri,816-831-5446,Direct,rose gold,10
+1178,Nicol,Pietraszek,Male,12/2/2016,Suite 89,Detroit,Michigan,313-212-6685,Paid Ads,iron,9
+1179,Kimberly,Hyams,Female,11/8/1983,4th Floor,Charlotte,North Carolina,704-697-0779,Organic,pewter,4
+1180,Marlena,Airey,Female,7/4/1960,Room 1067,Wilmington,Delaware,302-965-4655,Referral,copper,24
+1181,Gabbi,Kelland,Female,29/10/1988,Apt 1223,Manchester,New Hampshire,603-330-7288,Referral,copper,25
+1182,Jaquenette,Braksper,Female,19/10/1970,Room 72,Sacramento,California,916-434-8029,Organic,aluminum,12
+1183,Stephie,Longdon,Female,16/05/1962,Apt 1837,Atlanta,Georgia,770-623-6270,Direct,aluminum,20
+1184,Jillian,Croote,Female,9/8/1969,Suite 78,Springfield,Ohio,937-804-8796,Referral,iron,9
+1185,Roxi,Quinnelly,Bigender,4/2/1983,Suite 29,,California,916-241-4568,Organic,copper,29
+1186,Haleigh,Yeates,Female,18/09/1986,15th Floor,Knoxville,Tennessee,865-339-2262,Direct,nickel,6
+1187,Micky,Ivashov,Bigender,16/06/2008,Room 289,Portland,Oregon,971-229-6127,Paid Ads,pewter,27
+1188,Lindsay,Tomasini,Female,30/09/1971,Suite 46,Des Moines,Iowa,515-513-3901,Paid Ads,nickel,28
+1189,Skell,Poplee,Male,11/12/1980,Suite 71,San Francisco,California,415-546-5381,Organic,rose gold,20
+1190,Peg,Buckbee,Female,9/1/1969,PO Box 32176,Tucson,Arizona,520-448-3268,Organic,aluminum,22
+1191,Wiatt,Folk,Male,17/03/1990,PO Box 20247,Houston,Texas,281-712-7399,Organic,aluminum,19
+1192,Ambrose,Glenwright,Male,3/7/1976,Suite 61,Atlanta,Georgia,678-271-6579,Paid Ads,bronze,4
+1193,Biron,Yanele,Male,25/12/1968,Suite 21,Kansas City,Missouri,816-163-0551,Paid Ads,bronze,24
+1194,Ginni,Sackey,Female,30/04/1985,Apt 931,Cincinnati,Ohio,513-154-6904,Referral,nickel,15
+1195,Rodney,Warne,Male,12/2/1991,17th Floor,Louisville,Kentucky,502-708-3603,Direct,aluminum,13
+1196,Ally,Klossmann,Female,7/12/1978,Suite 10,Trenton,New Jersey,609-659-7086,Organic,copper,10
+1197,Clim,Berthelet,Male,21/06/2021,6th Floor,El Paso,Texas,915-464-4207,Paid Ads,iron,22
+1198,Glyn,Keatley,Male,7/7/1995,4th Floor,Olympia,Washington,360-151-6282,Paid Ads,brass,19
+1199,Sonnie,Fleury,Female,6/7/1988,Room 1650,Whittier,California,562-725-4889,Organic,brass,16
+1200,Jocelyn,Haet,Agender,6/11/1987,Room 1021,Toledo,Ohio,419-762-9877,Paid Ads,brass,3
+1201,Ruperto,Robic,Male,7/3/1971,Apt 1052,San Jose,California,408-516-2011,Direct,aluminum,18
+1202,Reggy,Sinnett,Male,24/12/1973,8th Floor,Topeka,Kansas,785-627-7041,Referral,pewter,21
+1203,Kath,Elves,Female,28/10/2015,PO Box 25898,Yonkers,New York,914-861-7095,Direct,bronze,27
+1204,Bennie,Eardley,Genderqueer,25/02/1997,Room 1832,Homestead,Florida,305-505-3474,Direct,rose gold,8
+1205,Drew,Bolley,Male,8/3/1961,14th Floor,Washington,District of Columbia,202-915-0265,Direct,iron,26
+1206,Vergil,Dracey,Male,4/6/1964,1st Floor,,Texas,210-998-0567,Direct,copper,25
+1207,Carly,Rabbet,Female,11/1/2009,Room 1639,Anaheim,California,949-380-7723,Referral,nickel,29
+1208,Fielding,Scupham,Male,29/12/2024,Apt 571,,Florida,786-445-5731,Organic,steel,12
+1209,Tilly,Vairow,Female,17/12/1973,Suite 21,Flint,Michigan,810-503-9637,Direct,aluminum,6
+1210,Gary,Essery,Polygender,25/09/2005,PO Box 38955,Shreveport,Louisiana,318-914-3461,Referral,nickel,24
+1211,Evita,Forrestall,Genderqueer,22/09/2011,7th Floor,Washington,District of Columbia,202-763-4550,Paid Ads,pewter,11
+1212,Leese,Autin,Female,13/02/2010,Apt 353,Houston,Texas,832-729-3135,Organic,bronze,19
+1213,Hayward,Gian,Male,22/04/1980,12th Floor,Detroit,Michigan,586-339-2234,Organic,aluminum,11
+1214,Delbert,Geroldini,Male,19/04/2008,Suite 92,Norman,Oklahoma,405-650-4392,Referral,titanium,16
+1215,Nye,Gebby,Male,18/04/1986,Apt 1091,Portland,Oregon,971-989-2242,Direct,pewter,7
+1216,Megan,Kernley,Female,2/3/2019,18th Floor,Tucson,Arizona,520-408-6964,Paid Ads,brass,2
+1217,Margaux,Swannie,Female,27/01/1967,15th Floor,Homestead,Florida,786-833-1227,Direct,brass,24
+1218,Corrinne,Goby,Female,11/9/1969,5th Floor,San Antonio,Texas,210-351-6375,Organic,iron,6
+1219,Camel,Gilardoni,Female,16/03/1961,Suite 66,Lexington,Kentucky,859-728-7887,Direct,nickel,16
+1220,Othilie,Humber,Female,25/10/1995,Apt 1853,Gastonia,North Carolina,704-690-0231,Direct,copper,13
+1221,Benjamin,Ianilli,Male,1/10/2017,PO Box 92345,Canton,Ohio,330-485-4864,Organic,brass,29
+1222,Flemming,Dowears,Male,14/04/2022,8th Floor,Austin,Texas,512-142-1319,Direct,pewter,21
+1223,Alec,Conkay,Male,18/09/1995,Room 1208,Bismarck,North Dakota,701-740-6359,Referral,copper,29
+1224,Halette,Ferrettini,Female,13/11/1989,16th Floor,Fresno,California,209-223-8881,Organic,steel,18
+1225,Charlena,Jefford,Female,26/04/1964,Apt 410,Peoria,Illinois,309-769-5231,Paid Ads,iron,19
+1226,Burnaby,Derks,Male,24/12/2023,Room 814,Jacksonville,Florida,904-888-3501,Paid Ads,rose gold,11
+1227,Richart,Steaning,Male,24/12/1972,PO Box 89129,,Illinois,312-676-0121,Organic,titanium,14
+1228,Daffi,Kless,Female,25/06/1963,Room 1653,Atlanta,Georgia,404-399-3940,Referral,pewter,12
+1229,Cecelia,Crone,Female,15/08/2007,13th Floor,Minneapolis,Minnesota,952-832-9356,Direct,aluminum,22
+1230,Anne-corinne,McGucken,Female,26/04/1980,Apt 1524,Baltimore,Maryland,410-453-0213,Organic,aluminum,17
+1231,Vassili,Dell Casa,Bigender,10/7/2010,2nd Floor,Pasadena,California,626-582-9009,Organic,aluminum,14
+1232,Quinta,Hrinchishin,Female,20/08/1972,Apt 852,Roanoke,Virginia,540-172-5840,Referral,bronze,19
+1233,Jonie,Kenaway,Female,3/12/1995,Suite 59,Garden Grove,California,310-972-0541,Direct,rose gold,19
+1234,Hildegarde,Skudder,Polygender,31/01/1967,Room 1815,Honolulu,Hawaii,808-673-2798,Direct,bronze,15
+1235,Bartholomeo,Denecamp,Male,6/7/1964,15th Floor,Montgomery,Alabama,334-330-6072,Direct,bronze,23
+1236,Hayden,Charrier,Male,28/03/1987,2nd Floor,Minneapolis,Minnesota,612-248-1596,Direct,iron,27
+1237,Marius,Coney,Male,4/8/1983,5th Floor,Fort Wayne,Indiana,260-830-6578,Paid Ads,pewter,20
+1238,Lou,Guilloux,Male,14/03/1973,PO Box 63809,Minneapolis,Minnesota,763-720-1318,Referral,rose gold,28
+1239,Derrik,Pykerman,Male,7/1/2024,Apt 140,Charlotte,North Carolina,704-634-1143,Organic,aluminum,7
+1240,Addy,Sapey,Female,1/10/2008,Apt 1286,Rockville,Maryland,240-132-1026,Direct,brass,9
+1241,Georgeta,Mewrcik,Female,23/11/1971,Suite 95,Columbus,Ohio,614-460-4991,Paid Ads,aluminum,28
+1242,Gradeigh,Downage,Male,20/03/2002,Apt 1161,Scottsdale,Arizona,602-251-8858,Paid Ads,aluminum,10
+1243,Bil,Worsalls,Male,18/12/1971,Suite 89,Los Angeles,California,424-136-5546,Referral,iron,1
+1244,Keefe,Laugherane,Male,27/10/1976,Room 920,Nashville,Tennessee,615-886-6538,Organic,titanium,9
+1245,Dacia,Whittleton,Female,27/07/2000,Apt 511,Charlotte,North Carolina,704-802-8920,Organic,copper,27
+1246,Marillin,Dikles,Female,26/08/2015,Suite 84,Panama City,Florida,850-139-8715,Paid Ads,titanium,28
+1247,Elvina,Carbin,Female,22/12/1987,17th Floor,Amarillo,Texas,806-219-1458,Direct,nickel,19
+1248,Hildagard,Quantrill,Genderqueer,2/8/2018,Suite 63,Amarillo,Texas,806-101-3795,Direct,bronze,10
+1249,Raina,Grinikhin,Female,27/12/1967,Room 774,Jefferson City,Missouri,573-313-0199,Paid Ads,steel,15
+1250,Stanislaw,Shorie,Male,10/12/2002,Room 1975,Tempe,Arizona,602-466-5811,Organic,brass,21
+1251,Celinka,Simmgen,Female,2/2/1999,PO Box 31587,Jackson,Mississippi,601-813-6113,Direct,aluminum,23
+1252,Monah,Gabey,Female,12/2/2013,Suite 40,Springfield,Missouri,417-103-9735,Direct,rose gold,15
+1253,Mannie,Vernalls,Male,26/11/2009,PO Box 161,New Haven,Connecticut,203-321-9146,Paid Ads,pewter,10
+1254,Bar,Rambaut,Male,16/10/2017,Suite 73,Fort Wayne,Indiana,260-688-2267,Organic,pewter,6
+1255,Ag,Creeboe,Female,5/12/1961,Room 1712,Madison,Wisconsin,608-830-8717,Organic,copper,9
+1256,Kiel,Bugdall,Male,8/6/1964,6th Floor,Youngstown,Ohio,330-605-7778,Direct,rose gold,25
+1257,Nataniel,Gery,Male,8/12/1971,Suite 66,Houston,Texas,979-418-5437,Paid Ads,pewter,10
+1258,Joby,Bruckental,Non-binary,2/8/1996,Room 945,Birmingham,Alabama,205-897-2724,Direct,pewter,30
+1259,Gage,Ianilli,Male,26/09/2012,6th Floor,Saint Louis,Missouri,314-516-4790,Direct,iron,25
+1260,Drusy,Polle,Female,11/2/1961,Suite 1,Washington,District of Columbia,202-627-2773,Direct,rose gold,11
+1261,Omero,Weir,Male,11/6/1973,Suite 73,Shreveport,Louisiana,318-867-8590,Organic,aluminum,20
+1262,Lesly,Dines,Female,30/06/2021,Room 1498,Washington,District of Columbia,202-161-4397,Referral,steel,27
+1263,Beth,Moniker,Female,27/08/1980,Apt 1134,Las Vegas,Nevada,702-332-1953,Organic,copper,30
+1264,Pietra,Turban,Female,30/01/1988,Apt 864,Little Rock,Arkansas,501-754-5065,Organic,titanium,12
+1265,Hunt,Pesselt,Male,21/03/2011,Suite 69,Cincinnati,Ohio,513-223-8105,Referral,pewter,17
+1266,Nicolle,Goodband,Female,2/11/2014,14th Floor,Louisville,Kentucky,502-411-9520,Referral,pewter,26
+1267,Zebadiah,Solomonides,Male,19/01/2016,Room 1780,Des Moines,Iowa,515-581-3600,Direct,copper,11
+1268,Randene,Chittim,Female,25/02/1972,Room 1319,Warren,Ohio,330-161-0032,Direct,titanium,4
+1269,Nissie,Dionisi,Female,30/06/1982,Room 1589,Arlington,Texas,214-329-8108,Organic,aluminum,23
+1270,Jesse,Tremollet,Male,9/10/2006,PO Box 88980,Mobile,Alabama,251-900-0242,Organic,rose gold,24
+1271,Aridatha,Edowes,Polygender,25/01/1962,PO Box 9697,Dallas,Texas,972-596-7640,Referral,rose gold,3
+1272,Robby,Paddington,Female,2/12/1998,Apt 1522,Springfield,Ohio,937-332-3416,Paid Ads,bronze,14
+1273,Griffith,Bing,Male,6/11/2010,PO Box 48081,Lincoln,Nebraska,402-290-2501,Direct,iron,24
+1274,Osmund,Ragles,Male,6/8/1963,Room 1065,Sunnyvale,California,408-163-2102,Direct,steel,13
+1275,Orelie,Coomes,Female,23/02/2024,Room 719,Fort Pierce,Florida,772-461-5813,Organic,copper,12
+1276,Minny,Mixer,Female,22/03/1972,3rd Floor,Colorado Springs,Colorado,719-714-9610,Direct,titanium,15
+1277,Jake,Sanches,Agender,23/03/1991,Apt 1839,Alexandria,Virginia,571-371-5301,Direct,iron,6
+1278,Lil,Aggott,Female,24/06/1993,Suite 81,Charleston,West Virginia,304-984-6246,Direct,pewter,30
+1279,Kayla,Doumenc,Bigender,17/07/1982,14th Floor,Henderson,Nevada,702-461-7444,Direct,pewter,11
+1280,Reade,Gilchrest,Male,27/05/2005,PO Box 98602,El Paso,Texas,915-244-2921,Referral,rose gold,19
+1281,Mary,Celand,Female,19/08/1977,Suite 1,Fort Lauderdale,Florida,954-645-0684,Paid Ads,pewter,17
+1282,Perry,Tash,Polygender,3/7/1976,Suite 11,Chicago,Illinois,312-550-0457,Direct,pewter,5
+1283,Felicio,Rodolf,Male,28/07/1986,PO Box 27304,San Jose,California,408-662-4220,Referral,steel,27
+1284,Antoni,Hartigan,Male,18/07/1972,16th Floor,Tampa,Florida,813-822-0906,Referral,brass,11
+1285,Verge,Spensley,Male,27/07/2016,Apt 1410,Norfolk,Virginia,757-819-7652,Direct,rose gold,20
+1286,Glen,Robshaw,Male,22/01/1976,4th Floor,Charleston,West Virginia,304-387-4026,Organic,bronze,19
+1287,Sanford,Kemish,Male,15/03/1982,Room 52,Worcester,Massachusetts,508-905-1400,Referral,bronze,11
+1288,Casie,Shuttlewood,Female,4/11/1992,Room 1848,New Orleans,Louisiana,504-492-1969,Direct,titanium,12
+1289,Christophorus,O'Glassane,Male,16/12/1999,Apt 1953,Trenton,New Jersey,609-169-8335,Paid Ads,aluminum,7
+1290,Charmain,Pencott,Female,18/11/2004,Suite 73,Gainesville,Florida,352-352-1685,Referral,steel,29
+1291,Neddy,Mussolini,Male,18/05/1978,Room 416,Albany,New York,518-380-1074,Paid Ads,aluminum,27
+1292,Brendis,Geroldi,Male,20/03/2024,Apt 1831,Spokane,Washington,509-774-3465,Organic,iron,24
+1293,Charin,Lindholm,Female,31/01/1999,Room 937,Sarasota,Florida,941-406-7258,Paid Ads,nickel,23
+1294,Angelle,Jaszczak,Female,12/8/1962,6th Floor,Monticello,Minnesota,763-595-5025,Referral,steel,25
+1295,Duncan,Schole,Male,25/11/2001,Apt 1624,New York City,New York,212-141-6909,Paid Ads,nickel,14
+1296,Timothee,Mannakee,Male,31/01/1971,PO Box 20425,Washington,District of Columbia,202-944-1441,Direct,nickel,10
+1297,Car,Hendriks,Male,10/4/2009,Apt 644,Washington,District of Columbia,202-431-3646,Direct,titanium,21
+1298,Gardy,Andover,Male,,7th Floor,South Bend,Indiana,574-600-7605,Direct,brass,28
+1299,Jaquelin,Ritmeier,Female,1/7/1993,Suite 26,Evansville,Indiana,812-645-9574,Direct,brass,22
+1300,Micaela,Langeley,Female,18/02/2008,Apt 1547,Grand Rapids,Michigan,616-623-5149,Direct,bronze,27
+1301,Cherry,Meaders,Female,29/10/2012,PO Box 75825,Cincinnati,Ohio,513-499-6212,Paid Ads,titanium,16
+1302,Corena,Issacov,Bigender,31/03/2005,PO Box 49645,Topeka,Kansas,785-982-4577,Direct,rose gold,20
+1303,Arlee,Crepel,Female,25/08/2015,Room 1990,Spring Hill,Florida,352-303-1714,Paid Ads,aluminum,14
+1304,Dorelia,Canavan,Female,23/10/1963,Room 1428,Topeka,Kansas,785-534-7362,Referral,pewter,24
+1305,Bettina,Spellesy,Female,21/01/2023,Apt 1635,Boston,Massachusetts,617-487-2631,Direct,copper,29
+1306,Lorain,Breslane,Female,28/09/1995,PO Box 97929,Chicago,Illinois,847-230-0359,Organic,aluminum,11
+1307,Sophia,Booij,Female,6/8/1966,PO Box 26306,New York City,New York,212-993-7223,Direct,steel,4
+1308,Rycca,Beckett,Female,29/03/2021,Room 189,Springfield,Illinois,217-200-3247,Paid Ads,nickel,16
+1309,Karia,Curwood,Genderfluid,17/12/1961,17th Floor,Greenville,South Carolina,864-892-2948,Paid Ads,copper,20
+1310,Sheila,Erie,Female,3/5/1982,PO Box 22352,Houston,Texas,713-569-7915,Referral,titanium,21
+1311,Tab,Bartley,Male,16/02/1985,PO Box 4130,Evansville,Indiana,812-291-3068,Organic,brass,12
+1312,Randal,Stainer,Male,4/12/2019,Apt 626,Fresno,California,559-390-6947,Paid Ads,copper,8
+1313,Cleo,Allnatt,Female,19/01/2023,PO Box 51825,Milwaukee,Wisconsin,414-360-7147,Organic,nickel,29
+1314,Kayla,Chopping,Female,22/06/2002,Room 401,Madison,Wisconsin,608-666-0746,Organic,nickel,1
+1315,Charmaine,Kime,Female,2/9/1990,Suite 12,Fort Lauderdale,Florida,954-562-4684,Direct,copper,15
+1316,Marlee,Cornfield,Bigender,23/11/1992,PO Box 36051,Richmond,Virginia,804-517-0536,Direct,pewter,18
+1317,Kaja,Nowak,Female,,PO Box 43754,Houston,Texas,832-129-8896,Organic,nickel,21
+1318,Claudelle,Borgne,Female,30/10/2010,11th Floor,Dearborn,Michigan,734-634-2413,Referral,pewter,27
+1319,Issi,Tumber,Agender,19/03/2020,Suite 14,Fresno,California,559-348-5543,Paid Ads,copper,16
+1320,Haley,Mawd,Male,15/11/2010,10th Floor,Gary,Indiana,219-524-8432,Direct,iron,11
+1321,Yancey,Bartoloma,Male,21/01/1964,Suite 88,Schaumburg,Illinois,224-850-5931,Direct,iron,20
+1322,Aron,Abbison,Male,1/8/1989,5th Floor,Mobile,Alabama,251-954-5793,Paid Ads,copper,12
+1323,Ophelie,Sigars,Female,9/2/1963,Suite 72,Sarasota,Florida,941-187-8509,Organic,pewter,8
+1324,Krishna,Bow,Male,10/1/2012,4th Floor,Alexandria,Louisiana,318-865-4996,Paid Ads,aluminum,26
+1325,Taddeusz,Duigan,,14/08/1965,12th Floor,Saint Paul,Minnesota,612-157-4722,Organic,brass,9
+1326,Lenna,Pilpovic,Female,18/06/2011,Suite 23,,Tennessee,615-187-8323,Paid Ads,pewter,30
+1327,Ritchie,Farebrother,Male,13/10/1981,Suite 9,Anderson,South Carolina,864-197-6211,Referral,copper,30
+1328,Byrann,Deere,Male,20/11/1972,PO Box 78012,Savannah,Georgia,912-700-7936,Referral,aluminum,30
+1329,Max,Gadsby,Female,26/12/1972,PO Box 97948,Philadelphia,Pennsylvania,267-338-0502,Paid Ads,rose gold,25
+1330,Guido,Kunzelmann,Male,21/02/1962,Room 214,New Orleans,Louisiana,504-379-8781,Paid Ads,nickel,6
+1331,Ethel,Vine,Female,9/8/1978,Suite 61,Louisville,Kentucky,502-212-8084,Organic,rose gold,9
+1332,Ettie,Lovelady,Female,1/5/2023,Room 262,Columbus,Ohio,614-799-3541,Organic,steel,5
+1333,Laverna,Kellard,Female,28/03/1975,Room 680,Washington,District of Columbia,202-185-1826,Direct,bronze,26
+1334,Fiorenze,Sackur,Female,9/3/1975,13th Floor,Hartford,Connecticut,860-914-9886,Organic,iron,12
+1335,Jean,Andryushin,Male,1/3/2024,11th Floor,Jacksonville,Florida,904-599-1016,Paid Ads,copper,28
+1336,Harp,Conigsby,Male,5/1/2014,PO Box 33982,New Orleans,Louisiana,504-821-1204,Direct,titanium,3
+1337,Lamont,Campo,Male,12/8/1985,2nd Floor,Rochester,New York,585-529-3505,Referral,rose gold,9
+1338,Syd,Prosch,Male,11/2/1987,Apt 1360,Evanston,Illinois,847-207-2718,Organic,rose gold,10
+1339,Misty,Whitmore,Genderfluid,24/01/2006,11th Floor,Akron,Ohio,330-648-5358,Referral,bronze,12
+1340,Smitty,Roskams,Non-binary,5/8/2003,Room 1892,Arlington,Virginia,571-240-5151,Direct,nickel,9
+1341,Ermin,Hellmore,Male,11/12/1969,Suite 23,Tucson,Arizona,520-757-2376,Referral,pewter,3
+1342,Elisabeth,Hussy,Female,29/11/1972,Room 1643,Brea,California,818-314-7758,Referral,aluminum,17
+1343,Marchelle,Grafhom,Genderqueer,17/02/1998,Apt 1069,,Texas,409-205-5604,Paid Ads,nickel,25
+1344,Cly,Allsepp,Male,25/11/1966,Apt 1739,Flushing,New York,347-996-4200,Referral,titanium,21
+1345,Mallissa,Hesey,Female,22/07/2021,1st Floor,,Florida,850-446-1821,Referral,iron,9
+1346,Bentley,St Quenin,Male,5/7/2021,PO Box 35156,Columbia,South Carolina,803-850-7326,Paid Ads,brass,30
+1347,Angus,Tolomei,Male,7/5/2022,9th Floor,New Orleans,Louisiana,504-951-9904,Referral,iron,7
+1348,Felicity,Orring,Female,17/09/1973,19th Floor,Monroe,Louisiana,318-483-9173,Referral,brass,13
+1349,Harwell,Giacopello,Male,26/07/1966,PO Box 67204,Detroit,Michigan,313-114-9453,Referral,rose gold,14
+1350,Willi,Kastel,Male,7/8/2011,PO Box 18614,Jackson,Mississippi,601-669-5979,Direct,rose gold,7
+1351,Leta,Anning,Female,30/12/2003,PO Box 35429,Lexington,Kentucky,859-272-2567,Organic,aluminum,7
+1352,Barbra,Barkus,Female,15/11/1971,Suite 100,,Florida,772-155-6984,Direct,steel,10
+1353,Andras,Macari,Genderfluid,25/06/1985,Suite 82,Jacksonville,Florida,904-485-5077,Referral,iron,18
+1354,Filbert,Gallie,Male,13/05/1995,16th Floor,Canton,Ohio,330-512-4706,Organic,aluminum,23
+1355,Jacky,Guitonneau,Female,14/03/1965,Apt 1037,New York City,New York,212-335-6064,Organic,rose gold,8
+1356,Coralie,Yitzowitz,Female,22/07/1997,Apt 395,,Florida,561-652-3784,Paid Ads,copper,30
+1357,Johannah,Ablett,Female,2/1/2018,PO Box 49291,Saint Louis,Missouri,314-727-8587,Direct,pewter,5
+1358,Albertine,Steen,Female,7/4/1981,Room 330,Greensboro,North Carolina,336-353-3211,Paid Ads,aluminum,25
+1359,Tammy,Bilbrook,Male,7/8/2011,Room 314,Brooksville,Florida,352-699-0951,Referral,nickel,6
+1360,Lin,Fernando,Male,31/05/1989,Room 1337,Fort Worth,Texas,817-238-7816,Direct,nickel,27
+1361,Allegra,Cowdroy,Female,25/09/2004,Room 727,Portland,Oregon,971-563-1686,Paid Ads,nickel,25
+1362,Marlowe,Kubiczek,Bigender,4/9/1996,Suite 24,Brooklyn,New York,212-643-3552,Organic,rose gold,23
+1363,Drew,Gunston,Male,31/05/1984,2nd Floor,Macon,Georgia,478-802-5982,Organic,titanium,11
+1364,Patrizia,McKeating,Female,2/4/2020,Suite 88,Raleigh,North Carolina,919-725-9208,Paid Ads,nickel,24
+1365,Thadeus,Rossbrooke,Male,12/9/1966,Room 16,Pasadena,California,626-422-1378,Referral,titanium,29
+1366,Marcela,Bang,Female,25/01/2004,PO Box 22774,Hialeah,Florida,305-135-4764,Organic,nickel,28
+1367,Collin,Cuvley,Male,2/7/1967,Apt 213,Miami,Florida,786-472-2629,Paid Ads,brass,4
+1368,Alberik,Dowglass,Male,6/8/2010,Room 950,Saint Paul,Minnesota,651-786-9594,Organic,iron,19
+1369,Xena,Mancer,Female,19/06/2014,Suite 39,Saint Paul,Minnesota,952-723-9890,Organic,bronze,2
+1370,Gib,Maccaddie,Male,12/4/1983,PO Box 33840,Washington,District of Columbia,202-655-6324,Referral,pewter,28
+1371,Eleen,Nott,Female,26/11/1968,13th Floor,Seattle,Washington,206-133-7395,Direct,steel,16
+1372,Denny,Humpage,Female,1/11/1994,5th Floor,Riverside,California,909-246-8080,Direct,brass,4
+1373,Manon,O'Corhane,Female,19/04/1979,Apt 268,Newark,Delaware,302-944-6460,Paid Ads,steel,10
+1374,Bendix,Gladdolph,Male,3/8/2015,Apt 418,Terre Haute,Indiana,812-398-1580,Direct,steel,3
+1375,Luce,Byforth,Genderfluid,19/07/1980,PO Box 17656,Van Nuys,California,323-972-4423,Direct,rose gold,7
+1376,Rhea,McCawley,Female,19/05/1969,Apt 1619,Grand Forks,North Dakota,701-655-1590,Paid Ads,nickel,20
+1377,Chrissie,Greated,Female,15/12/2024,Room 176,Dayton,Ohio,937-757-5798,Referral,pewter,16
+1378,Chev,Kerne,Male,24/08/1999,5th Floor,Oklahoma City,Oklahoma,405-384-3864,Paid Ads,titanium,2
+1379,Hillyer,Coslett,Male,7/12/1967,Apt 1343,Honolulu,Hawaii,808-542-2414,Organic,titanium,19
+1380,Michele,Newgrosh,Male,19/11/1971,Apt 737,Flushing,New York,347-378-4818,Direct,rose gold,25
+1381,Calhoun,Mullaly,Male,4/6/1995,Room 288,Detroit,Michigan,810-917-0901,Organic,nickel,27
+1382,Luther,Fairfull,Male,28/08/1988,PO Box 66251,Atlanta,Georgia,404-631-7609,Direct,rose gold,22
+1383,Isaac,Gipp,Male,8/3/1988,Suite 55,Peoria,Illinois,309-882-2922,Organic,rose gold,9
+1384,Kevin,Mayers,Male,26/05/2016,PO Box 55080,Seattle,Washington,206-991-5441,Paid Ads,pewter,2
+1385,Estrella,Hotchkin,Female,18/09/1981,Room 534,New Hyde Park,New York,516-785-9480,Direct,copper,2
+1386,Willyt,Salle,Female,15/03/2001,Apt 440,Tyler,Texas,903-278-4710,Referral,aluminum,12
+1387,Chiquita,Jovicevic,Female,23/01/2024,10th Floor,Richmond,Virginia,804-576-2486,Direct,bronze,28
+1388,Bartolemo,Cudby,Male,24/01/1984,Apt 928,Iowa City,Iowa,319-426-4761,Paid Ads,brass,8
+1389,Tonnie,Dockray,Male,4/10/1990,Room 1834,Los Angeles,California,323-538-2142,Paid Ads,iron,28
+1390,Weylin,Grigoryev,,19/03/1981,Room 1742,Orlando,Florida,321-214-8208,Organic,rose gold,12
+1391,Jeremias,Brikner,Male,16/04/1985,Apt 1192,North Hollywood,California,323-141-2350,Direct,copper,27
+1392,Sayres,De Andreis,,25/11/2017,PO Box 36186,Fort Wayne,Indiana,260-801-5847,Referral,rose gold,27
+1393,Collete,Pitrollo,Bigender,23/07/2006,PO Box 92147,Alexandria,Virginia,571-112-2704,Organic,pewter,11
+1394,Tabatha,Keeri,Female,8/8/1993,Suite 14,Valley Forge,Pennsylvania,484-874-5709,Organic,steel,9
+1395,Arch,Kobus,Male,13/03/2020,PO Box 44688,Washington,District of Columbia,202-632-2043,Paid Ads,iron,25
+1396,Cordy,Elnough,Male,10/7/1979,18th Floor,Largo,Florida,727-536-1155,Paid Ads,iron,28
+1397,Anne-marie,Delacroux,Female,6/5/2005,Room 1959,,Ohio,419-181-1895,Referral,steel,30
+1398,Rasla,Gisborne,Female,12/8/2020,Apt 280,Mesa,Arizona,480-670-1848,Organic,aluminum,7
+1399,Rourke,Yeoland,Male,17/04/2024,10th Floor,San Francisco,California,415-694-7905,Organic,aluminum,2
+1400,Flori,Brack,Female,20/10/2013,PO Box 966,Newport Beach,California,714-736-1209,Referral,rose gold,8
+1401,Martynne,Simioni,Female,30/10/1962,18th Floor,Miami,Florida,305-715-1887,Paid Ads,iron,14
+1402,Hugh,Wanley,Male,5/6/2022,Apt 315,Dayton,Ohio,513-593-6818,Paid Ads,steel,7
+1403,Shanta,Dowdall,Female,21/07/2007,Room 1241,Chattanooga,Tennessee,423-333-2262,Paid Ads,iron,12
+1404,Selene,Delacourt,Female,20/03/1964,8th Floor,Fullerton,California,714-774-3384,Organic,brass,12
+1405,Eugenius,Bischof,Male,15/02/1983,Room 482,Houston,Texas,281-922-6649,Organic,pewter,30
+1406,Ximenez,Lillyman,Male,24/06/2015,Suite 86,Young America,Minnesota,952-251-1228,Referral,titanium,29
+1407,Marieann,Seacombe,Female,28/07/1969,Suite 39,Staten Island,New York,718-478-6456,Referral,aluminum,19
+1408,Stace,Janaud,Female,27/07/2000,Apt 1098,Dallas,Texas,972-893-1549,Direct,rose gold,6
+1409,Balduin,Extill,Male,16/09/2016,7th Floor,Denver,Colorado,303-733-0874,Direct,copper,17
+1410,Hildegaard,Finn,Female,7/7/1971,9th Floor,Orlando,Florida,407-738-3809,Organic,nickel,29
+1411,Patrizio,Deeney,Male,8/7/1994,Apt 1030,Sacramento,California,916-376-8049,Direct,steel,11
+1412,Menard,Dewi,Male,31/08/1995,11th Floor,Stockton,California,209-550-3865,Organic,bronze,14
+1413,Webb,Longworth,Male,29/08/1980,Apt 1105,Jackson,Mississippi,601-303-9570,Paid Ads,nickel,23
+1414,Saunderson,Springtorp,Male,17/05/2004,18th Floor,Gainesville,Florida,352-288-6824,Organic,brass,18
+1415,Pattin,Gisby,Male,19/07/1981,PO Box 30872,Flint,Michigan,810-487-6876,Direct,iron,27
+1416,Rik,Hillyatt,Male,4/9/1976,Apt 1072,Pensacola,Florida,850-671-5640,Organic,nickel,3
+1417,Osborne,Elman,Male,24/11/1998,PO Box 91832,Tuscaloosa,Alabama,205-288-1898,Referral,aluminum,29
+1418,Zonnya,Yvens,Polygender,23/06/2013,11th Floor,,Texas,713-625-1263,Direct,iron,21
+1419,Therine,Geer,Female,18/04/1982,Room 17,Tacoma,Washington,253-121-0248,Direct,brass,27
+1420,Jodie,Gleeson,Female,7/8/1987,12th Floor,Phoenix,Arizona,602-494-9161,Referral,iron,21
+1421,Crista,D'Acth,Female,27/09/1980,PO Box 54054,Lafayette,Louisiana,337-156-9290,Paid Ads,titanium,19
+1422,Sonnie,Kean,Male,6/9/2014,PO Box 35798,Tempe,Arizona,480-646-9822,Referral,iron,16
+1423,Annis,Ringsell,Female,8/8/2003,7th Floor,Cincinnati,Ohio,513-718-6839,Direct,pewter,28
+1424,Fayette,Papachristophorou,Genderfluid,1/4/2019,PO Box 21442,Mc Keesport,Pennsylvania,412-160-6940,Referral,titanium,18
+1425,Gilberto,Gladden,Male,24/07/2008,PO Box 61458,Sacramento,California,916-212-1886,Paid Ads,rose gold,3
+1426,Gaelan,Theakston,Male,16/12/2000,Suite 5,Washington,District of Columbia,202-588-3325,Organic,steel,10
+1427,Eugene,Rustich,Male,21/10/2009,Room 1526,Washington,District of Columbia,202-535-4995,Referral,aluminum,22
+1428,Deb,Lieber,Female,19/07/1987,8th Floor,Spokane,Washington,509-540-5233,Paid Ads,nickel,1
+1429,Tina,Flinn,Female,22/10/1967,Suite 5,Norfolk,Virginia,757-958-8168,Direct,aluminum,9
+1430,Mala,Ballefant,Female,12/1/1996,Room 1233,Port Washington,New York,516-774-9975,Direct,bronze,18
+1431,Eyde,Antoinet,Female,,Suite 2,Miami Beach,Florida,305-489-6554,Organic,titanium,20
+1432,Nicolle,Hubner,Female,1/11/1967,Apt 567,Tulsa,Oklahoma,918-867-1708,Paid Ads,pewter,29
+1433,Bradan,Timberlake,Male,1/1/1972,PO Box 24630,Midland,Texas,432-975-1595,Referral,steel,6
+1434,Claiborn,Brommage,Agender,21/07/2003,PO Box 12344,Bakersfield,California,661-199-8531,Organic,pewter,20
+1435,Corinne,Broader,Female,11/7/2007,Suite 86,Las Vegas,Nevada,702-919-2497,Referral,steel,13
+1436,Claretta,McGeouch,Agender,28/07/2005,18th Floor,Springfield,Illinois,217-747-5161,Referral,copper,20
+1437,Trey,Ciccerale,Male,1/1/1978,15th Floor,,California,213-724-3686,Organic,nickel,9
+1438,Gael,Epperson,Male,20/07/2021,PO Box 43354,Buffalo,New York,716-437-3381,Organic,nickel,27
+1439,Flory,Perry,Male,14/02/2011,Suite 35,,California,650-903-7126,Direct,titanium,9
+1440,Andras,Bareham,Genderqueer,30/04/2023,Apt 1614,San Francisco,California,415-618-5251,Referral,nickel,17
+1441,Lita,Coggon,Female,5/12/1983,15th Floor,Fort Smith,Arkansas,479-560-3205,Referral,copper,9
+1442,Elberta,Harrington,Female,16/11/1978,PO Box 19760,Detroit,Michigan,313-156-3795,Referral,aluminum,23
+1443,Dione,MacGiffin,Female,30/05/1990,Apt 1834,Bloomington,Illinois,309-589-4416,Direct,bronze,8
+1444,Simone,Woodcroft,Genderqueer,4/10/2013,Suite 49,Sioux Falls,South Dakota,605-536-9244,Paid Ads,brass,26
+1445,Saundra,Jahncke,Female,22/02/2014,PO Box 19959,Montgomery,Alabama,334-297-9264,Referral,steel,11
+1446,Lorne,Oene,Female,7/5/1974,PO Box 73349,El Paso,Texas,915-149-6727,Referral,copper,9
+1447,Brnaby,Hadcroft,Agender,23/10/1975,Suite 90,Wilmington,Delaware,302-271-2233,Direct,copper,29
+1448,Horatia,Caroll,Genderfluid,2/7/1965,Apt 1178,York,Pennsylvania,717-798-6906,Organic,brass,26
+1449,Catlin,Toor,Female,9/2/1983,Apt 1696,San Jose,California,408-974-5604,Referral,steel,28
+1450,Neron,Fould,Male,28/08/1995,Apt 257,Lubbock,Texas,806-350-9239,Referral,titanium,18
+1451,Donny,Polglaze,Female,18/08/1982,Room 1295,Littleton,Colorado,303-821-0882,Organic,iron,22
+1452,Grete,Heeran,Female,6/1/2006,Suite 41,Dallas,Texas,469-425-5741,Organic,steel,2
+1453,Claire,Craigg,Male,15/11/2012,Suite 59,Providence,Rhode Island,401-287-4445,Direct,aluminum,21
+1454,Woodman,Cecil,Male,8/11/2004,PO Box 36788,Gilbert,Arizona,480-889-9868,Paid Ads,bronze,17
+1455,Lindy,MacRierie,Male,23/09/1999,PO Box 36990,Lexington,Kentucky,859-748-8292,Organic,titanium,5
+1456,Nolly,McLeman,Male,9/1/1984,13th Floor,Sioux City,Iowa,712-628-1690,Paid Ads,steel,16
+1457,Neysa,Gadman,Female,25/07/1986,3rd Floor,Washington,District of Columbia,202-185-5985,Referral,nickel,27
+1458,Cara,Ruecastle,Female,2/3/2016,Apt 826,Columbus,Georgia,706-113-2316,Paid Ads,bronze,11
+1459,Poul,Delacourt,Male,5/6/1983,3rd Floor,Fort Wayne,Indiana,260-981-5574,Paid Ads,aluminum,24
+1460,Euell,Lewens,Male,19/12/1991,PO Box 87526,Pensacola,Florida,850-438-3313,Referral,copper,14
+1461,Morgun,de Mendoza,Male,8/9/2018,PO Box 16149,Louisville,Kentucky,502-224-9447,Referral,steel,10
+1462,Winnah,Robjant,Female,19/03/2000,PO Box 10851,Topeka,Kansas,785-570-8225,Organic,brass,8
+1463,Sanford,Baytrop,Male,6/5/2024,Room 755,North Hollywood,California,818-868-4149,Direct,pewter,22
+1464,Tish,Benoist,Female,3/2/1966,PO Box 47207,Beaumont,Texas,409-595-9783,Referral,rose gold,19
+1465,Barbra,Busher,Female,2/1/2017,9th Floor,Des Moines,Iowa,515-556-9482,Organic,brass,17
+1466,Had,Rignold,Male,12/9/1960,Apt 766,Orlando,Florida,321-254-2107,Paid Ads,titanium,24
+1467,Cindelyn,Guirard,Female,19/07/1974,Apt 969,Des Moines,Iowa,515-125-0434,Organic,aluminum,20
+1468,Melvyn,Ralls,Male,18/10/2021,Apt 1577,Stockton,California,209-775-3525,Referral,pewter,30
+1469,Heath,Mallard,Female,27/03/2001,8th Floor,Austin,Texas,512-487-1959,Organic,nickel,26
+1470,Justin,Baldassi,Male,28/09/1989,Room 1052,Pittsburgh,Pennsylvania,412-379-3538,Direct,titanium,10
+1471,Reuven,Chezelle,Male,,Suite 42,Amarillo,Texas,806-311-0572,Paid Ads,steel,1
+1472,Lanni,De Mitris,Female,20/07/1964,PO Box 22045,Orlando,Florida,407-836-5344,Direct,iron,15
+1473,Eric,Bailes,Male,23/07/2002,Room 1914,Tulsa,Oklahoma,918-721-0856,Referral,titanium,6
+1474,Vinni,Gladdolph,Female,10/10/1963,Suite 47,Washington,District of Columbia,202-857-6979,Direct,rose gold,19
+1475,Emilio,Madoc-Jones,Male,28/03/2003,Suite 64,Fayetteville,North Carolina,910-446-8923,Paid Ads,bronze,18
+1476,Ingeborg,Spillane,Female,28/05/2001,PO Box 91207,Newport Beach,California,949-815-5152,Organic,aluminum,11
+1477,Lamont,Lanfranconi,Male,7/10/2009,Apt 1421,Louisville,Kentucky,502-496-4905,Direct,nickel,25
+1478,Frants,Ferneyhough,Polygender,20/06/2002,Room 1742,Peoria,Illinois,309-719-5195,Referral,aluminum,5
+1479,Luise,Mindenhall,Female,27/10/1999,PO Box 69953,Atlanta,Georgia,678-287-2426,Direct,steel,30
+1480,Dominik,Malenoir,Male,17/01/2010,Room 1665,Midland,Texas,432-154-7911,Paid Ads,copper,1
+1481,Benetta,Mahony,Female,23/08/1988,10th Floor,Sacramento,California,510-708-6004,Paid Ads,steel,2
+1482,Faith,Ridolfi,Female,5/2/2023,5th Floor,Evansville,Indiana,812-323-4835,Organic,bronze,13
+1483,Birch,Stovold,Male,23/08/1996,PO Box 65784,Honolulu,Hawaii,808-822-2195,Paid Ads,brass,4
+1484,Nikolas,Golby,Male,14/10/1973,Room 647,Bryan,Texas,979-336-4692,Organic,brass,7
+1485,Jude,Gerge,Male,28/08/2015,Room 634,Charlotte,North Carolina,704-931-2008,Paid Ads,bronze,28
+1486,Ulrich,Chittock,Male,22/12/2000,Suite 3,Denver,Colorado,303-766-8356,Direct,aluminum,4
+1487,Khalil,Worters,Male,28/10/1990,11th Floor,Tulsa,Oklahoma,918-685-3776,Direct,bronze,9
+1488,Leonanie,Apperley,Female,2/6/2004,7th Floor,,Florida,863-619-9282,Organic,iron,20
+1489,Ursola,Melmar,Female,3/6/1962,Apt 1573,New York City,New York,646-380-6550,Direct,copper,27
+1490,Shane,Mawson,Female,23/07/1991,PO Box 84581,Valdosta,Georgia,229-257-4498,Paid Ads,copper,5
+1491,Dorene,Clapison,Polygender,11/5/1969,Suite 61,Miami,Florida,954-514-3918,Paid Ads,steel,16
+1492,Carmelita,Eades,Female,30/07/1963,Room 431,Dallas,Texas,469-342-3846,Organic,nickel,30
+1493,Marigold,Jakel,Female,27/05/2013,Apt 1586,Tucson,Arizona,520-338-9051,Organic,steel,2
+1494,Freddy,Redgate,Male,22/01/1982,PO Box 71956,Morgantown,West Virginia,304-355-4849,Referral,steel,10
+1495,Dasha,Mc Corley,Female,15/07/1990,Apt 753,Trenton,New Jersey,609-120-1473,Referral,copper,17
+1496,Bradney,Bryant,Male,6/5/1995,Apt 740,Buffalo,New York,716-103-6253,Paid Ads,titanium,25
+1497,Oberon,Hendren,Male,28/05/1972,PO Box 20733,Kansas City,Missouri,816-306-1611,Paid Ads,nickel,22
+1498,Adah,Agglione,Female,25/01/1989,Apt 145,New York City,New York,212-812-4268,Organic,iron,8
+1499,Lev,Osmond,Male,10/10/2019,Apt 1302,Jacksonville,Florida,904-661-3445,Organic,rose gold,18
+1500,Gunter,Forrington,Male,,7th Floor,Pittsburgh,Pennsylvania,412-736-6455,Referral,pewter,15

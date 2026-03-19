@@ -1,0 +1,101 @@
+Destination_ID,Destination_City,Destination_Country,Region,Airport_Code,Destination_Category
+101,Huyang,China,Africa,HAJ,Tropical Paradise
+102,San Pedro Jocopilas,Guatemala,Africa,EVD,Sacred Journey
+103,Sila,Indonesia,Europe,WNP,Thrilling Expedition
+104,Tianchi,China,Europe,KJU,Mountain Retreat
+105,Luoqiao,China,America,CCI,Hiking Escape
+106,Zhenzhushan,China,Australia,LBE,Coastal Haven
+107,Liqizhuang,China,Australia,BWW,Coastal Haven
+108,Mollas,Albania,Europe,YGM,Tropical Paradise
+109,Babakanloa,Indonesia,Africa,SNH,Tropical Paradise
+110,Verin Dvin,Armenia,Asia,BYM,Sacred Journey
+111,Baimi,China,Africa,ZMH,Hiking Escape
+112,Posedarje,Croatia,Europe,ELM,Thrilling Expedition
+113,Abbeville,France,Asia,YHR,Tropical Paradise
+114,Villa Carlos Paz,Argentina,Africa,AMZ,Hiking Escape
+115,Gurayevsk,Russia,Australia,JPR,Cityscape
+116,Shostka,Ukraine,Australia,SJE,Sacred Journey
+117,Honolulu,United States,Europe,LUC,Spiritual Quest
+118,Filipe,Cape Verde,America,SBF,Sandy Getaway
+119,Clarines,Venezuela,Australia,DAK,Spiritual Quest
+120,Hasselby,Sweden,Asia,GAC,Tropical Paradise
+121,Agria,Greece,Australia,VXO,Hiking Escape
+122,Songshan,China,Asia,YQM,Spiritual Quest
+123,Novoaleksandrovsk,Russia,Asia,IKT,Hiking Escape
+124,Kwikila,Papua New Guinea,Australia,PDS,Mountain Retreat
+125,Verkhnya Rozhanka,Ukraine,Europe,JHB,Coastal Haven
+126,Debesy,Russia,America,RIJ,Mountain Retreat
+127,Piaski,Poland,Asia,KEN,Sacred Journey
+128,Huaguoshan,China,Australia,MJS,Sandy Getaway
+129,Vihti,Finland,Asia,RTN,Coastal Haven
+130,Ambalavao,Madagascar,America,BMD,Hiking Escape
+131,Pruszkaw,Poland,Europe,ZTR,Sandy Getaway
+132,Pemex,Mexico,Australia,DPL,Sandy Getaway
+133,Nidri,Greece,Europe,YXX,Coastal Haven
+134,El Alamo,Mexico,America,PAA,Sandy Getaway
+135,Pulau Pinang,Malaysia,Asia,MHD,Tropical Paradise
+136,Colcabamba,Peru,Asia,WDH,Mountain Retreat
+137,Ape,Latvia,Australia,CYM,Sandy Getaway
+138,Sanmiaoqian,China,Asia,UYL,Tropical Paradise
+139,Tangnan,China,Africa,HKG,Cityscape
+140,Washington,United States,Australia,ILO,Hiking Escape
+141,Buynichy,Belarus,America,ENN,Metropolitan Excursion
+142,Jubb Ramlah,Syria,Europe,MQF,Tropical Paradise
+143,Jaqua,Panama,Europe,RIA,Spiritual Quest
+144,Vnanje Gorice,Slovenia,Africa,YAI,Coastal Haven
+145,Yelizovo,Russia,Australia,IQT,Cityscape
+146,Paipa,Hungary,Europe,SAX,Sacred Journey
+147,Al Muwayh,Saudi Arabia,Asia,PHF,Spiritual Quest
+148,Bunisari,Indonesia,Africa,HMG,Hiking Escape
+149,Beiyuan,China,Africa,ERE,Hiking Escape
+150,Crumlin,Ireland,America,MMT,Coastal Haven
+151,Houxiang,China,Europe,KLA,Coastal Haven
+152,Isyangulovo,Russia,Asia,XVL,Sandy Getaway
+153,Al Qamayayah,Syria,Africa,MLN,Spiritual Quest
+154,Kaping,Sweden,America,SPG,Coastal Haven
+155,Castelaµes,Portugal,America,UEL,Hiking Escape
+156,Gemblengmulyo,Indonesia,Asia,MHD,Coastal Haven
+157,Neskaupstaaur,Iceland,America,LHE,Thrilling Expedition
+158,Pakel,Indonesia,Australia,TGO,Sandy Getaway
+159,Porosozero,Russia,America,BJV,Hiking Escape
+160,Konibodom,Tajikistan,Australia,IPI,Sacred Journey
+161,Rumboci,Bosnia and Herzegovina,America,CCX,Metropolitan Excursion
+162,Cimanglid,Indonesia,America,FFT,Sandy Getaway
+163,Dalupirip,Philippines,Asia,HKV,Coastal Haven
+164,Nakiti,Greece,Europe,RKS,Thrilling Expedition
+165,Yanzhou,China,Asia,MAG,Hiking Escape
+166,Libacao,Philippines,America,SLA,Mountain Retreat
+167,Yamaranguila,Honduras,America,CLV,Cityscape
+168,Wubao,China,Australia,NSV,Thrilling Expedition
+169,San Vicente,Philippines,Europe,CDR,Thrilling Expedition
+170,Yangirabot,Uzbekistan,Africa,IBA,Metropolitan Excursion
+171,Salakuray,Indonesia,Australia,VRE,Thrilling Expedition
+172,Mlangali,Tanzania,America,TTD,Cityscape
+173,Zhangxiong,China,Australia,HBT,Tropical Paradise
+174,Abnab,Egypt,Asia,OOL,Hiking Escape
+175,Duluth,United States,Asia,KZC,Coastal Haven
+176,Cacula,Brazil,Africa,FCA,Mountain Retreat
+177,Wudong,China,Europe,WIL,Tropical Paradise
+178,Liulin,China,America,TYM,Thrilling Expedition
+179,Yaqian,China,Africa,BMG,Cityscape
+180,Novhorodka,Ukraine,Australia,HLM,Coastal Haven
+181,Gabi,Philippines,Australia,KPI,Spiritual Quest
+182,Tarfaya,Morocco,Australia,HZH,Sacred Journey
+183,Longsha,China,Australia,TAT,Thrilling Expedition
+184,Donggu,China,America,PDZ,Thrilling Expedition
+185,Codrington,Antigua and Barbuda,America,SBT,Sandy Getaway
+186,Zuwarah,Libya,Asia,PTU,Thrilling Expedition
+187,Horodne,Ukraine,Africa,KCZ,Mountain Retreat
+188,Mikhaylovka,Russia,Australia,WAX,Sacred Journey
+189,Puerto Castilla,Honduras,Australia,SKW,Sandy Getaway
+190,Ekpoma,Nigeria,Australia,DAL,Spiritual Quest
+191,Long ha,Vietnam,America,MHT,Thrilling Expedition
+192,Dongping,China,Europe,IOU,Coastal Haven
+193,Senduro,Indonesia,America,YWB,Sandy Getaway
+194,Genave,Switzerland,America,XCZ,Metropolitan Excursion
+195,Nsok,Equatorial Guinea,America,UGT,Metropolitan Excursion
+196,Amirabad,Pakistan,Africa,GCW,Coastal Haven
+197,Mesa,Indonesia,Africa,MNM,Sandy Getaway
+198,Poaarevac,Serbia,Europe,MFF,Cityscape
+199,Vanersborg,Sweden,America,OAA,Mountain Retreat
+200,Balazar,Portugal,America,FOD,Coastal Haven

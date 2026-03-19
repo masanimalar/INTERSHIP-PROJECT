@@ -1,0 +1,201 @@
+Trip_ID,Travel_Type,Hotel_Name,Hotel_Star_Rating,Room_Category,Seat_Class
+501,Roommates,Whispering Winds Lodge,3,Penthouse,First
+502,Team,Whispering Pines Resort,4,Premium,Exclusive
+503,Family,Rosewood Manor,2,Grand,Deluxe
+504,Colleagues,Pine Valley Inn,3,Premium,Premium
+505,Couple,Sunflower Inn,5,Executive,Executive
+506,Couple,Moonlight Manor,3,Penthouse,Executive
+507,Group,Mountain View Lodge,5,Premium,Luxury
+508,Group,Mountain Top Lodge,3,Platinum,Economy
+509,Gang,Blue Sky Resort,3,VIP,Executive
+510,Solo,Mountain Top Lodge,5,Grand,First
+511,Solo,Pine Valley Inn,3,Executive,Standard
+512,Colleagues,Emerald Isle Resort,2,Executive,Exclusive
+513,Team,Blue Sky Resort,2,Penthouse,Executive
+514,Friends,Seaside Escape Resort,5,Executive,Exclusive
+515,Solo,Wilderness Lodge,2,VIP,Luxury
+516,Solo,Forest Haven Hotel,2,Executive,Standard
+517,Colleagues,Silver Lake Inn,4,Penthouse,Economy
+518,Couple,Pine Valley Inn,4,Executive,Business
+519,Team,Pine Valley Inn,4,Platinum,Economy
+520,Group,Crystal Waters Resort,4,VIP,Exclusive
+521,Colleagues,Whispering Pines Resort,2,Platinum,Deluxe
+522,Squad,Harbor View Hotel,2,Economy,Economy
+523,Roommates,Wilderness Lodge,2,Economy,Deluxe
+524,Gang,Starlight Inn,3,VIP,Business
+525,Couple,Lakeside Retreat,3,Luxury,Deluxe
+526,Roommates,Sunrise Inn,2,Grand,Exclusive
+527,Colleagues,Whispering Winds Lodge,4,Grand,Premium
+528,Solo,Harbor View Hotel,4,Penthouse,Economy
+529,Team,Crystal Waters Resort,3,Luxury,Standard
+530,Group,Majestic Manor,3,VIP,VIP
+531,Team,Majestic Manor,5,Premium,Standard
+532,Roommates,Serenity Suites,5,VIP,Standard
+533,Team,Sapphire Sands Hotel,3,Exclusive,Luxury
+534,Team,Riverfront Retreat,4,Grand,Premium
+535,Family,Wilderness Lodge,3,Exclusive,Luxury
+536,Roommates,Moonlight Manor,2,VIP,Premium
+537,Team,Emerald Isle Resort,5,VIP,Deluxe
+538,Family,Whispering Pines Resort,5,VIP,Business
+539,Friends,Whispering Winds Lodge,2,Premium,Luxury
+540,Squad,Majestic Manor,3,Exclusive,Luxury
+541,Squad,Tranquil Haven Hotel,3,Luxury,Luxury
+542,Colleagues,Sunset Inn,4,Luxury,Exclusive
+543,Family,Sapphire Sands Hotel,3,Exclusive,Luxury
+544,Group,Sunrise Inn,3,Exclusive,Premium
+545,Roommates,Tranquil Haven Hotel,5,VIP,First
+546,Team,Riverfront Retreat,5,Luxury,Premium
+547,Friends,Blue Sky Resort,5,Executive,First
+548,Roommates,Rosewood Manor,5,Platinum,Economy
+549,Squad,Wilderness Lodge,3,Elite,Executive
+550,Solo,Blue Sky Resort,5,Elite,VIP
+551,Couple,Whispering Winds Lodge,2,Penthouse,First
+552,Family,Mountain Top Lodge,5,Premium,Executive
+553,Group,Tranquil Haven Hotel,3,Luxury,VIP
+554,Colleagues,Forest Haven Hotel,3,Grand,Executive
+555,Couple,Golden Sands Hotel,2,Premium,Executive
+556,Group,Pine Valley Inn,3,Premium,Exclusive
+557,Roommates,Moonlight Manor,4,Penthouse,VIP
+558,Solo,Golden Sands Hotel,2,Exclusive,Executive
+559,Family,Pine Valley Inn,2,Economy,Luxury
+560,Group,Whispering Pines Resort,4,Elite,Premium
+561,Squad,Forest Haven Hotel,2,VIP,Economy
+562,Group,Crystal Waters Resort,4,Platinum,First
+563,Couple,Whispering Pines Resort,3,Platinum,Exclusive
+564,Couple,Silver Lake Inn,3,Grand,Deluxe
+565,Colleagues,Sunrise Inn,5,Elite,Business
+566,Couple,Silver Lake Inn,4,Exclusive,Executive
+567,Friends,Riverfront Retreat,4,Platinum,Exclusive
+568,Couple,Blue Sky Resort,3,Platinum,Luxury
+569,Group,Moonlight Manor,3,Premium,VIP
+570,Couple,Rosewood Manor,3,Luxury,Standard
+571,Friends,Whispering Pines Resort,3,Elite,Luxury
+572,Roommates,Forest Haven Hotel,2,Elite,Deluxe
+573,Group,Mountain Top Lodge,3,Luxury,Executive
+574,Gang,Blue Sky Resort,4,Grand,Business
+575,Gang,Rosewood Manor,2,Exclusive,Luxury
+576,Colleagues,Whispering Winds Lodge,3,VIP,Deluxe
+577,Squad,Harbor View Hotel,4,Platinum,First
+578,Family,Wilderness Lodge,5,Executive,Economy
+579,Solo,Seaside Escape Resort,3,Penthouse,VIP
+580,Solo,Majestic Manor,2,Premium,Exclusive
+581,Team,Whispering Winds Lodge,5,VIP,First
+582,Team,Majestic Manor,3,Executive,Executive
+583,Team,Rosewood Manor,4,Luxury,Standard
+584,Gang,Whispering Winds Lodge,5,Exclusive,Premium
+585,Roommates,Whispering Winds Lodge,5,VIP,Executive
+586,Friends,Sunflower Inn,5,Premium,Economy
+587,Team,Seaside Escape Resort,5,Luxury,Executive
+588,Family,Blue Sky Resort,5,Elite,Exclusive
+589,Colleagues,Forest Haven Hotel,5,Penthouse,Deluxe
+590,Roommates,Pine Valley Inn,5,Grand,Deluxe
+591,Group,Tranquil Haven Hotel,2,Exclusive,Premium
+592,Roommates,Blue Sky Resort,5,VIP,Business
+593,Couple,Rosewood Manor,4,VIP,Exclusive
+594,Couple,Cedar Ridge Retreat,2,Economy,Business
+595,Family,Sunflower Inn,5,Exclusive,Business
+596,Roommates,Wilderness Lodge,3,Exclusive,Luxury
+597,Couple,Ocean Breeze Resort,4,VIP,Luxury
+598,Team,Sunflower Inn,2,Penthouse,Premium
+599,Gang,Maple Leaf Manor,5,VIP,Exclusive
+600,Squad,Mountain View Lodge,4,Economy,First
+601,Colleagues,Starlight Inn,5,Executive,Premium
+602,Squad,Crystal Waters Resort,4,Elite,Standard
+603,Couple,Rosewood Manor,4,Penthouse,Luxury
+604,Solo,Sunflower Inn,3,VIP,Deluxe
+605,Group,Riverfront Retreat,4,Executive,Premium
+606,Colleagues,Tranquil Haven Hotel,5,Executive,First
+607,Friends,Crystal Waters Resort,5,Penthouse,Executive
+608,Colleagues,Silver Lake Inn,4,Penthouse,Business
+609,Group,Lakeside Retreat,4,Platinum,Premium
+610,Solo,Sunset Inn,3,Penthouse,Executive
+611,Colleagues,Wilderness Lodge,3,Penthouse,Executive
+612,Friends,Pine Valley Inn,4,Economy,Business
+613,Couple,Rosewood Manor,4,Exclusive,Standard
+614,Couple,Mountain Top Lodge,2,Platinum,Business
+615,Solo,Wilderness Lodge,2,Penthouse,Business
+616,Solo,Emerald Isle Resort,5,VIP,Exclusive
+617,Friends,Moonlight Manor,3,Grand,Exclusive
+618,Gang,Riverfront Retreat,2,Executive,Deluxe
+619,Roommates,Moonlight Manor,3,Premium,Exclusive
+620,Colleagues,Forest Haven Hotel,5,Premium,Exclusive
+621,Gang,Golden Gate Hotel,3,Grand,Economy
+622,Friends,Harbor View Hotel,5,VIP,Business
+623,Team,Sunrise Inn,5,Exclusive,Standard
+624,Solo,Silver Lake Inn,3,Luxury,Standard
+625,Friends,Sunrise Inn,2,Penthouse,Premium
+626,Colleagues,Moonlight Manor,4,Grand,Deluxe
+627,Couple,Majestic Manor,5,VIP,Standard
+628,Roommates,Sunrise Inn,2,Executive,Exclusive
+629,Couple,Golden Gate Hotel,2,Executive,Executive
+630,Solo,Sunflower Inn,5,Platinum,VIP
+631,Colleagues,Sapphire Sands Hotel,5,Penthouse,VIP
+632,Squad,Mountain View Lodge,5,Exclusive,Exclusive
+633,Friends,Silver Lake Inn,3,Executive,Luxury
+634,Couple,Whispering Pines Resort,3,Luxury,Economy
+635,Solo,Whispering Winds Lodge,2,Platinum,Economy
+636,Couple,Silver Lake Inn,3,Platinum,Standard
+637,Friends,Harbor View Hotel,4,Economy,Business
+638,Squad,Rosewood Manor,2,VIP,Economy
+639,Couple,Crystal Waters Resort,3,Luxury,Standard
+640,Group,Emerald Isle Resort,3,Executive,First
+641,Couple,Pine Valley Inn,3,Luxury,Business
+642,Squad,Sunset Inn,3,VIP,Premium
+643,Roommates,Sunset Inn,3,VIP,Economy
+644,Roommates,Ocean Breeze Resort,3,Platinum,Business
+645,Roommates,Emerald Isle Resort,5,Economy,Business
+646,Family,Lakeside Retreat,5,Penthouse,Exclusive
+647,Squad,Golden Gate Hotel,3,Economy,Standard
+648,Colleagues,Majestic Manor,4,Exclusive,Deluxe
+649,Roommates,Cedar Ridge Retreat,3,Executive,Exclusive
+650,Squad,Wilderness Lodge,5,Penthouse,VIP
+651,Team,Emerald Isle Resort,4,Elite,Luxury
+652,Friends,Pine Valley Inn,5,Grand,VIP
+653,Couple,Silver Lake Inn,2,Premium,Luxury
+654,Squad,Sunrise Inn,3,Executive,First
+655,Colleagues,Whispering Pines Resort,5,Economy,Exclusive
+656,Friends,Ocean Breeze Resort,3,Exclusive,VIP
+657,Colleagues,Serenity Suites,5,Economy,First
+658,Roommates,Whispering Pines Resort,5,Luxury,Luxury
+659,Roommates,Cedar Ridge Retreat,2,Luxury,First
+660,Gang,Seaside Escape Resort,5,Luxury,First
+661,Couple,Silver Lake Inn,3,Grand,Standard
+662,Gang,Starlight Inn,2,Luxury,Deluxe
+663,Team,Tranquil Haven Hotel,4,Elite,Executive
+664,Family,Sunset Inn,5,Executive,Luxury
+665,Solo,Pine Valley Inn,3,VIP,Exclusive
+666,Squad,Ocean Breeze Resort,3,Exclusive,Exclusive
+667,Group,Rosewood Manor,4,Penthouse,Deluxe
+668,Roommates,Golden Sands Hotel,5,Platinum,Premium
+669,Group,Starlight Inn,5,VIP,Deluxe
+670,Colleagues,Sapphire Sands Hotel,5,Platinum,Luxury
+671,Colleagues,Seaside Escape Resort,3,Elite,VIP
+672,Team,Serenity Suites,3,Elite,Luxury
+673,Squad,Lakeside Retreat,3,Platinum,Executive
+674,Friends,Sunrise Inn,2,VIP,Exclusive
+675,Family,Sunrise Inn,2,Luxury,Economy
+676,Friends,Lakeside Retreat,2,Luxury,Deluxe
+677,Colleagues,Harbor View Hotel,5,Economy,Business
+678,Solo,Emerald Isle Resort,5,Economy,VIP
+679,Group,Whispering Pines Resort,3,Economy,Deluxe
+680,Squad,Silver Lake Inn,2,Exclusive,Economy
+681,Solo,Sunrise Inn,5,Platinum,Standard
+682,Gang,Golden Sands Hotel,4,Elite,Exclusive
+683,Solo,Whispering Pines Resort,3,Elite,Premium
+684,Colleagues,Ocean Breeze Resort,2,Premium,Luxury
+685,Gang,Blue Sky Resort,5,Premium,Deluxe
+686,Team,Mountain View Lodge,5,Executive,Executive
+687,Solo,Whispering Winds Lodge,4,VIP,Premium
+688,Team,Seaside Escape Resort,4,Executive,Deluxe
+689,Squad,Cedar Ridge Retreat,5,VIP,Executive
+690,Couple,Tranquil Haven Hotel,4,Exclusive,Executive
+691,Roommates,Maple Leaf Manor,3,Luxury,Exclusive
+692,Friends,Sunflower Inn,5,Executive,Premium
+693,Solo,Seaside Escape Resort,4,Economy,Premium
+694,Couple,Lakeside Retreat,4,Platinum,Executive
+695,Team,Sunflower Inn,3,Grand,Premium
+696,Team,Golden Gate Hotel,3,Luxury,Premium
+697,Couple,Majestic Manor,2,Elite,Luxury
+698,Group,Pine Valley Inn,2,Executive,Business
+699,Family,Moonlight Manor,5,Exclusive,Premium
+700,Solo,Moonlight Manor,3,Premium,Luxury
